@@ -1,6 +1,6 @@
 # Stratigraphy Simulator
 
-A educational browser game for practising stratigraphic diagrams ('Harris matrices') of archaeological excavations.
+An educational browser game for practising stratigraphic diagrams ('Harris matrices') of archaeological excavations.
 
 ## Usage
 
