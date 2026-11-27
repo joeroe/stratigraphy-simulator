@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stratigraphy Simulator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Stratigraphy Simulator</h1>
+  <p class="sub">Draw the stratigraphic diagram (Harris matrix) for the section on the left.
+  Later/above in the ground = higher in the diagram. Connect only contexts in a
+  <em>direct</em> stratigraphic relation.</p>
+  <div class="counters">
+    <span id="solved">Solved: 0</span>
+    <span id="streak">Streak: 0</span>
+    <span id="incorrect">Incorrect: 0</span>
+    <span class="seed">Scenario <code id="seedcode">—</code></span>
+  </div>
+</header>
+
+<main>
+  <section class="panel">
+    <h2>Section</h2>
+    <svg id="section" role="img" aria-label="Section drawing"></svg>
+  </section>
+
+  <section class="panel grow">
+    <h2>Your diagram</h2>
+    <p class="hint">Drag a card onto another card to connect them: the dragged card
+    overlies the other. The diagram then tidies itself into a neat layout. Drag a card
+    to an empty spot just to move it. Click a connection to remove it.</p>
+    <div id="workspace" class="workspace"></div>
+    <div class="controls">
+      <button id="check">Check</button>
+      <button id="reveal">Reveal answer</button>
+      <button id="next">New scenario</button>
+      <span class="code-entry">
+        <input id="codeinput" placeholder="code e.g. L3-…" size="12">
+        <button id="codego">Load</button>
+      </span>
+    </div>
+    <div id="feedback" class="feedback"></div>
+  </section>
+</main>
+
+<script src="lib/d3.min.js"></script>
+<script type="module">
+  import { createGame } from './src/game.js';
+  createGame(document.body);
+</script>
+</body>
+</html>

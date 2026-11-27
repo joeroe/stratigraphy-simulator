@@ -1,0 +1,52 @@
+* { box-sizing: border-box; }
+body {
+  font-family: Georgia, 'Times New Roman', serif;
+  margin: 0;
+  background: #f7f3ea;
+  color: #241c10;
+}
+header {
+  padding: 16px 24px 8px;
+  border-bottom: 2px solid #d8cdb4;
+}
+h1 { margin: 0 0 4px; font-size: 22px; }
+.sub { margin: 0 0 10px; color: #5a4c34; max-width: 70ch; }
+.counters { display: flex; gap: 20px; font-size: 15px; padding-bottom: 8px; }
+.counters .seed code { background: #efe6d2; padding: 1px 6px; border-radius: 4px; }
+
+main { display: flex; gap: 20px; padding: 18px 24px; align-items: flex-start; }
+.panel {
+  background: #fffdf7;
+  border: 1px solid #d8cdb4;
+  border-radius: 8px;
+  padding: 14px;
+}
+.panel.grow { flex: 1; }
+h2 { margin: 0 0 8px; font-size: 17px; }
+.hint { margin: 0 0 10px; font-size: 13px; color: #6a5a40; }
+
+#section { display: block; margin: 0 auto; }
+.workspace-svg {
+  background: #fbf8f1; border: 1px dashed #d8cdb4; border-radius: 6px;
+  display: block; width: 100%; height: 440px;
+}
+.workspace-svg .card.drop-target rect {
+  stroke: #a03028; stroke-width: 3;
+}
+
+.controls { margin-top: 12px; display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button {
+  font: inherit; font-size: 14px; padding: 6px 14px;
+  background: #7a5a2a; color: #fff; border: none; border-radius: 6px; cursor: pointer;
+}
+button:hover { background: #654a22; }
+#reveal, #next { background: #6a5a40; }
+.code-entry { margin-left: auto; display: flex; gap: 6px; }
+.code-entry input { font: inherit; font-size: 13px; padding: 4px 6px; }
+.code-entry button { background: #6a5a40; }
+
+.feedback { margin-top: 12px; font-size: 14px; min-height: 1em; }
+.feedback.ok { color: #2c6e2c; }
+.feedback.err { color: #a03028; }
+.feedback.info { color: #33475c; }
+.feedback ul { margin: 6px 0 0; padding-left: 20px; }
